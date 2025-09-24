@@ -8,7 +8,7 @@ function App() {
 
   return (
     <div className='flex items-center justify-center'>
-      <div className='flex items-center w-[550px] h-[868px] bg-[#23252C] mt-10'>
+      <div className='flex items-center  w-[550px] h-[868px] bg-[#23252C] mt-10'>
         <div className='w-[317px] h-[780px] bg-[#1A1B21] ml-[116.5px] rounded-3xl overflow-hidden'>
             <Info />
             <About />

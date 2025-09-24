@@ -4,5 +4,9 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/scrimba-solo-projects/business-card/',
   plugins: [react(), tailwindcss()],
+  build: {
+    outDir: 'dist'
+  }
 })
