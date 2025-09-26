@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import { CohereClientV2 } from "cohere-ai";
 
 const cohere = new CohereClientV2({
-        token: 'xxx',
+        token: 'your api key',
     });
 
 export default function Card (){
