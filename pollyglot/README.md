@@ -1,16 +1,43 @@
-# React + Vite
+# 🌐 Text Translator App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React-based translation app powered by the **Cohere API**.  
+It allows users to type text, select a target language, and translate the input with one click.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- 📝 **Live Input**: Users can type text into a styled input box.  
+- ⏳ **Debounced Input**: The app only captures text after the user stops typing (500ms).  
+- 🌍 **Language Selection**: Choose from French 🇫🇷, Spanish 🇪🇸, or Japanese 🇯🇵.  
+- 🎨 **Dynamic UI**:
+  - Highlights selected language in a colored label.  
+  - Input and output boxes styled with consistent sizes and rounded corners.  
+- 🔄 **Translation Flow**:
+  - Translate button validates input + language selection.  
+  - Shows **“Translating…”** state until response is received.  
+  - Displays translation in a result box (different color from input).  
+  - Language selection is hidden after translation.  
+  - Button turns into **“Start Over”** to reset.  
+- ⚡ **Cohere API Integration**: Sends input + language to Cohere and fetches translations.  
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🖼️ Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Initial screen with input + language options  
+   ![Landing Page](./screenshots/pollyglot-landing-page.png)
+
+2. Selecting a language  
+   ![French](./screenshots/french-selected.png)
+
+3. Translation loading 
+   ![Loading page](./screenshots/french-loading.png)
+
+4. Translation complete 
+   ![French Translation](./screenshots/french-translated.png)
+
+5. Japanese translation with transliteration
+   ![Japanese Translation](./screenshots/japanese-translated.png)
+
+---
